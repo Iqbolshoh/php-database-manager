@@ -1,3 +1,13 @@
 h1 {
   color: red;
 }
+
+
+/* Let long emails wrap so the Delete button stays visible on phones */
+#usersTable td {
+  vertical-align: middle;
+}
+
+#usersTable td:nth-child(3) {
+  overflow-wrap: anywhere;
+}
