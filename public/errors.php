@@ -27,8 +27,13 @@ $errors = [
     ],
 ];
 
-$error_code = $_GET['error'] ?? 404;
-$error = $errors[$error_code] ?? $errors[404];
+// Only known codes are accepted, so nothing from the URL is ever printed.
+$error_code = (int) ($_GET['error'] ?? 404);
+if (!isset($errors[$error_code])) {
+    $error_code = 404;
+}
+$error = $errors[$error_code];
+http_response_code($error_code);
 ?>
 
 <!DOCTYPE html>
