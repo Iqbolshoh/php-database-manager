@@ -1,6 +1,6 @@
-CREATE DATABASE IF NOT EXISTS php_database_menager;
+CREATE DATABASE IF NOT EXISTS php_database_manager;
 
-USE php_database_menager;
+USE php_database_manager;
 
 CREATE TABLE IF NOT EXISTS users (
     id INT AUTO_INCREMENT PRIMARY KEY,

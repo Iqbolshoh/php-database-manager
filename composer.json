@@ -1,4 +1,8 @@
 {
+    "name": "iqbolshoh/php-database-manager",
+    "description": "PHP Database Manager: a small PDO helper class (CRUD, count, transactions, CSRF token) with a user management demo page.",
+    "type": "project",
+    "license": "MIT",
     "autoload": {
         "psr-4": {
             "App\\": "app/"
