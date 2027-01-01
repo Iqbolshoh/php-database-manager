@@ -24,3 +24,5 @@ Thumbs.db
 # 🛠 Debug and error logs
 *.log
 php_errorlog
+# Local environment (copy .env.example to .env)
+.env
